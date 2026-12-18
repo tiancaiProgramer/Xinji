@@ -1,0 +1,27 @@
+name: 功能建议
+description: 提出新功能、简化操作或改进页面的建议
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里是公开页面。请使用虚构示例，勿附真实工资单、账本、账号或密钥。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你想完成什么
+      description: 目前在哪个页面操作，遇到了什么困难？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望怎样改进
+      description: 可以举一个使用场景，说明怎样操作会更方便。
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 当前应用版本（选填）
